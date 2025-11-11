@@ -1,0 +1,19 @@
+import 'package:flutter/material.dart';
+
+class LoginScreen extends StatelessWidget {
+  const LoginScreen({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(title: Text('Đăng Nhập')),
+      body: Center(
+        child: ElevatedButton(
+          onPressed: () {
+          },
+          child: Text('Đăng nhập (Admin)'),
+        ),
+      ),
+    );
+  }
+}
